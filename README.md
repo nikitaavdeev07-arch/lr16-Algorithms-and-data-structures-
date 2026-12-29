@@ -527,7 +527,7 @@ Bird  penguin("Пингвин", 4, 15.0, false);
 
 ## 10. Ссылка на Git-репозиторий
 
-**Репозиторий:** https://github.com/nikitaavdeev07-arch/lr13-Algorithms-and-data-structures-
+**Репозиторий:** https://github.com/nikitaavdeev07-arch/lr16-Algorithms-and-data-structures-
 
 **Файлы проекта:**
 - `Project2/Project2.cpp` — исходный код лабораторной работы №16
